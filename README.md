@@ -125,5 +125,5 @@ SQL-Retail-Analytics/
 
 ## Author
 
-**Saumya Pandey** | Roll No: A039  
+**Saumya Pandey**
 SQL Analytics Project — Retail, HR & Customer Domain Analysis

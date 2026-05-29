@@ -1,0 +1,101 @@
+order_id,customer_id,customer_name,region,product_category,product_name,quantity,unit_price,total_amount,order_date,payment_method
+1,28,Jasmine Thomas,West,Clothing,Shirt,10,704.58,7045.8,2023-12-20,Cash
+2,11,Dustin Sandoval,West,Clothing,Dress,2,567.16,1134.32,2023-12-28,Credit Card
+3,1,Troy Caldwell,West,Electronics,Tablet,7,864.45,6051.15,2024-10-09,UPI
+4,13,Michael Myers,South,Furniture,Bookshelf,9,243.75,2193.75,2024-06-19,Wallet
+5,1,Carolyn Miller,East,Electronics,Smartphone,10,52.09,520.9,2024-12-21,Wallet
+6,24,Ashley Armstrong,East,Clothing,Dress,9,272.88,2455.92,2023-11-10,UPI
+7,7,Dr. Samantha Rivera,West,Sports,Gloves,4,461.18,1844.72,2024-01-09,UPI
+8,20,Dustin Simmons,South,Grocery,Milk,1,494.92,494.92,2025-01-24,Credit Card
+9,29,David Bond,West,Clothing,Shirt,7,633.79,4436.53,2025-02-26,UPI
+10,14,Jesus Cain,West,Electronics,Smartphone,10,285.63,2856.3,2024-01-18,Debit Card
+11,17,Steve Peterson,West,Clothing,Jacket,3,263.92,791.76,2023-11-01,UPI
+12,17,Christopher Rubio,South,Clothing,Shirt,8,224.8,1798.4,2025-03-04,Credit Card
+13,22,Victor Schmidt,South,Electronics,Smartwatch,3,73.49,220.47,2025-02-06,Cash
+14,22,Charles Simmons,East,Grocery,Sugar,3,387.38,1162.14,2023-11-03,Wallet
+15,9,Randall Anderson,South,Clothing,Shoes,9,393.28,3539.52,2023-09-24,Debit Card
+16,26,Lisa Parrish,North,Grocery,Sugar,1,662.46,662.46,2024-02-23,Debit Card
+17,3,Theresa Wise,West,Sports,Football,5,710.86,3554.3,2024-02-28,Wallet
+18,20,Elizabeth Cook,North,Sports,Basketball,3,70.12,210.36,2024-03-02,Credit Card
+19,10,Matthew Ayala,South,Clothing,Shirt,9,441.79,3976.11,2025-04-25,Wallet
+20,26,Steven Crane,East,Electronics,Smartwatch,7,81.75,572.25,2024-05-10,UPI
+21,16,Jacob Fuentes,North,Grocery,Rice,7,913.49,6394.43,2024-06-08,Cash
+22,16,Lindsey Morgan,North,Sports,Cricket Bat,2,755.04,1510.08,2025-01-11,Credit Card
+23,8,Lisa Todd,West,Electronics,Laptop,4,451.37,1805.48,2025-03-12,Cash
+24,16,Caitlyn Dean,North,Grocery,Milk,5,227.16,1135.8,2024-05-30,UPI
+25,23,Catherine Ellis,East,Electronics,Smartphone,4,334.91,1339.64,2025-04-12,Wallet
+26,21,Brandy Foster,East,Sports,Gloves,2,478.96,957.92,2024-10-05,Cash
+27,27,Cynthia Johnson,South,Clothing,Shirt,4,339.93,1359.72,2024-08-15,UPI
+28,6,Shawn Arias,East,Furniture,Bookshelf,1,779.57,779.57,2025-07-11,Wallet
+29,13,Jeffrey Flores,East,Grocery,Rice,7,998.15,6987.05,2024-06-01,Debit Card
+30,11,Jared Brown,South,Clothing,Shoes,3,876.79,2630.37,2024-10-11,Debit Card
+31,8,Timothy Ortiz,East,Clothing,Jeans,7,524.27,3669.89,2025-01-22,Wallet
+32,26,Michael Mccann,East,Grocery,Milk,9,676.04,6084.36,2024-04-10,UPI
+33,28,Nicole Palmer,North,Furniture,Bookshelf,6,170.88,1025.28,2023-09-21,Cash
+34,13,Joseph West,North,Furniture,Table,5,679.41,3397.05,2024-05-26,UPI
+35,18,Tiffany Fowler,East,Clothing,Shoes,1,814.09,814.09,2025-02-17,Credit Card
+36,28,Jessica Deleon,East,Grocery,Sugar,4,398.87,1595.48,2024-02-04,Cash
+37,29,Michael Moon,East,Electronics,Laptop,8,484.84,3878.72,2024-10-17,UPI
+38,19,Steven Martinez,South,Sports,Gloves,2,258.41,516.82,2024-11-29,Debit Card
+39,13,Christina Stewart DDS,West,Grocery,Wheat,9,194.38,1749.42,2023-09-27,Credit Card
+40,6,Sydney Davis,West,Electronics,Laptop,5,827.69,4138.45,2024-05-01,Credit Card
+41,2,Dr. Devin White,West,Grocery,Wheat,9,607.17,5464.53,2024-05-23,Cash
+42,26,Anthony Fletcher,West,Grocery,Sugar,5,657.55,3287.75,2024-11-05,Cash
+43,18,Tammy Williamson,North,Grocery,Wheat,6,485.94,2915.64,2025-01-24,Credit Card
+44,9,Laura Clark,East,Electronics,Headphones,7,920.49,6443.43,2025-06-04,Wallet
+45,28,Shawn Simmons MD,East,Clothing,Shoes,1,410.19,410.19,2025-05-05,UPI
+46,4,Thomas Weiss MD,North,Electronics,Headphones,5,764.29,3821.45,2024-05-23,Wallet
+47,2,Austin Munoz,West,Furniture,Sofa,7,672.64,4708.48,2023-12-24,Debit Card
+48,8,Zachary Jackson,West,Electronics,Smartwatch,2,466.14,932.28,2024-09-05,Debit Card
+49,26,Teresa Rodriguez,West,Electronics,Smartphone,5,886.11,4430.55,2024-05-17,Debit Card
+50,8,Megan Rogers,West,Grocery,Sugar,5,924.44,4622.2,2023-11-08,Debit Card
+51,5,Dawn Mccullough,West,Furniture,Table,6,128.47,770.82,2023-10-16,Debit Card
+52,25,Jennifer Graham,West,Clothing,Jacket,4,443.87,1775.48,2024-10-25,Credit Card
+53,28,Andrea Burch,East,Furniture,Table,8,695.1,5560.8,2025-01-22,Credit Card
+54,22,Dr. Kathy Nelson PhD,South,Sports,Gloves,5,437.64,2188.2,2025-01-02,UPI
+55,11,Laura Dixon,South,Sports,Basketball,3,555.8,1667.4,2024-09-20,Credit Card
+56,4,Brenda Goodwin,North,Clothing,Shoes,7,503.54,3524.78,2023-11-26,Wallet
+57,3,Abigail Gray,West,Clothing,Shirt,2,785.25,1570.5,2025-02-24,UPI
+58,30,Jennifer Warren,East,Furniture,Sofa,7,607.73,4254.11,2024-06-24,UPI
+59,25,Dana Mason,West,Furniture,Bookshelf,2,567.17,1134.34,2023-11-27,Cash
+60,6,Anthony Walton,West,Grocery,Milk,6,96.14,576.84,2024-02-04,Wallet
+61,28,Mary Everett,North,Clothing,Jeans,10,792.29,7922.9,2025-07-18,Debit Card
+62,8,Lisa Mcpherson,South,Sports,Gloves,5,542.12,2710.6,2023-11-07,Debit Card
+63,6,Mr. Reginald Petersen,North,Sports,Football,5,143.8,719.0,2024-08-06,Debit Card
+64,15,Amy Dunlap,North,Furniture,Chair,1,18.73,18.73,2024-01-12,Credit Card
+65,26,Jonathan Howard,East,Furniture,Bookshelf,1,54.96,54.96,2025-07-12,Cash
+66,20,Heather Thomas,West,Electronics,Smartphone,10,684.93,6849.3,2025-07-07,Wallet
+67,9,Brian Clark,East,Furniture,Bookshelf,7,593.85,4156.95,2025-09-08,Credit Card
+68,14,Amanda Williams,North,Grocery,Oil,10,660.57,6605.7,2024-07-22,UPI
+69,18,Nancy Gross,North,Grocery,Wheat,4,730.7,2922.8,2023-10-19,Credit Card
+70,27,Timothy Copeland,East,Sports,Football,2,242.06,484.12,2024-01-12,UPI
+71,30,Katherine Torres,West,Clothing,Dress,6,716.78,4300.68,2025-08-25,UPI
+72,3,Kenneth Lopez,South,Furniture,Table,3,777.53,2332.59,2024-12-19,UPI
+73,19,James Young,South,Clothing,Dress,4,510.67,2042.68,2024-09-22,UPI
+74,5,Douglas Barnes,West,Grocery,Sugar,6,359.23,2155.38,2025-04-20,Credit Card
+75,16,Regina Hernandez,South,Clothing,Jacket,5,656.51,3282.55,2024-10-25,Cash
+76,13,Daniel Zhang,West,Clothing,Shoes,4,161.83,647.32,2025-03-15,Cash
+77,2,Veronica Phillips,North,Furniture,Chair,9,234.38,2109.42,2024-07-06,Debit Card
+78,20,Chelsea Villa,South,Clothing,Jacket,5,818.12,4090.6,2024-11-27,Debit Card
+79,19,Sarah Moore,East,Electronics,Smartphone,8,350.11,2800.88,2025-02-20,Wallet
+80,14,Shawn Maldonado,South,Clothing,Shirt,3,642.15,1926.45,2024-08-21,Cash
+81,18,Robert Wolfe,West,Clothing,Jeans,1,413.99,413.99,2024-01-09,Debit Card
+82,3,Melissa Love,North,Grocery,Wheat,7,668.85,4681.95,2025-05-06,Credit Card
+83,3,Amy Myers,West,Grocery,Oil,10,596.7,5967.0,2024-12-21,Wallet
+84,8,Adrienne Lucero,South,Electronics,Smartphone,1,891.81,891.81,2024-02-29,Credit Card
+85,3,Valerie Williamson MD,South,Sports,Gloves,3,528.74,1586.22,2024-12-26,Credit Card
+86,24,Jonathan Williams,South,Clothing,Shoes,9,430.43,3873.87,2024-05-03,Cash
+87,23,Nancy Hernandez,North,Furniture,Sofa,1,134.18,134.18,2024-08-20,Debit Card
+88,13,Rachel King,South,Sports,Tennis Racket,6,880.45,5282.7,2023-10-28,Debit Card
+89,27,Melissa Nelson,South,Furniture,Bookshelf,8,321.65,2573.2,2023-12-11,UPI
+90,15,Tricia Pratt,South,Sports,Basketball,5,761.84,3809.2,2024-08-21,Cash
+91,7,Patricia Mcdowell,East,Grocery,Oil,3,277.27,831.81,2025-04-07,Cash
+92,30,Carolyn Johnson,South,Clothing,Jeans,8,689.14,5513.12,2024-06-07,UPI
+93,20,Theresa Mitchell,East,Electronics,Smartwatch,3,733.61,2200.83,2024-08-02,Debit Card
+94,6,Thomas Carroll,South,Sports,Football,9,482.53,4342.77,2024-12-15,Debit Card
+95,7,Timothy Bradley,North,Clothing,Shirt,5,391.37,1956.85,2023-11-11,Debit Card
+96,18,Zachary Stevens MD,North,Clothing,Jeans,7,649.03,4543.21,2024-01-13,UPI
+97,2,Matthew Kelly,North,Clothing,Jeans,7,42.09,294.63,2024-04-24,Cash
+98,13,Michael Davis,East,Clothing,Jacket,3,167.86,503.58,2024-06-13,Wallet
+99,21,Kristin Bailey,West,Grocery,Rice,10,642.6,6426.0,2024-08-30,Wallet
+100,10,Pamela Hall,North,Grocery,Milk,6,294.96,1769.76,2024-05-27,Credit Card
